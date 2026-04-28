@@ -1,11 +1,11 @@
 from random import randint
 win = False
 end = False
-startPoint = int(input("whats your start point: "))
-endpoint = int(input(f"start from {startPoint} to...: "))
-computerGuess = randint(startPoint, endpoint)
-computerSay = "";
+computerSay = ""
 while end == False:
+    startPoint = int(input("whats your start point: "))
+    endpoint = int(input(f"start from {startPoint} to...: "))
+    computerGuess = randint(startPoint, endpoint)
     while win == False:
         userGuess = int(input("whats your guess: "))
         if userGuess > computerGuess:
@@ -16,4 +16,11 @@ while end == False:
             computerSay = "thats correct good job wow!!"
             win = True
         print(computerSay)
-    playagain = int(input("do you want to play again?(1 = yes, 2 = no): "))
+    playAgain = int(input("do you want to play again?(1 = yes, 2 = no): "))
+    if playAgain == 1:
+        win = False
+        computerSay = "its my plesure, lets play again ;)";
+    elif playAgain == 2:
+        end = True
+        computerSay = "ok see you next time :)"
+    print(computerSay)
