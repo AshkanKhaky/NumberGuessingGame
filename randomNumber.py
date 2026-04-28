@@ -16,11 +16,16 @@ while end == False:
             computerSay = "thats correct good job wow!!"
             win = True
         print(computerSay)
-    playAgain = int(input("do you want to play again?(1 = yes, 2 = no): "))
-    if playAgain == 1:
-        win = False
-        computerSay = "its my plesure, lets play again ;)"
-    elif playAgain == 2:
-        end = True
-        computerSay = "ok see you next time :)"
+    while True:
+        playAgain = int(input("do you want to play again?(1 = yes, 2 = no): "))
+        if playAgain == 1:
+            win = False
+            computerSay = "its my plesure, lets play again ;)"
+            break
+        elif playAgain == 2:
+            end = True
+            computerSay = "ok see you next time :)"
+            break
+        else:
+            print("pls enter one of the options")
     print(computerSay)
