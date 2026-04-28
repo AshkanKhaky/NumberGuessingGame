@@ -1,5 +1,7 @@
 from random import randint
 win = False
-while win:
-    startPoint = int(input("whats your start point: "))
-    endpoint = int(input(f"start from {startPoint} to...: "))
+startPoint = int(input("whats your start point: "))
+endpoint = int(input(f"start from {startPoint} to...: "))
+computerGuess = randint(startPoint, endpoint)
+while win == False:
+    userGuess = int(input("whats your guess: "))
